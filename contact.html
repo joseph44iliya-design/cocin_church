@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us - COCIN LCC Giri</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f7fb;
+}
+
+nav{
+    background-color:navy;
+    padding:15px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.nav-logo{
+    width:50px;
+    height:50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.contact-banner{
+    background:linear-gradient(135deg, navy, skyblue);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.contact-container{
+    max-width:1000px;
+    margin:50px auto;
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.contact-info,
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    flex:1;
+    min-width:300px;
+}
+
+.contact-info h2,
+.contact-form h2{
+    color:navy;
+}
+
+.contact-info p{
+    line-height:1.8;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:navy;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:darkblue;
+}
+
+footer{
+    background:navy;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+@media (max-width: 768px){
+
+    /* Navbar */
+    nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .nav-logo{
+        width: 40px;
+        height: 40px;
+    }
+
+    nav a{
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    /* Hero / Banner Sections */
+    .hero,
+    .church-banner,
+    .school-banner,
+    .gallery-banner,
+    .announcement-banner,
+    .contact-banner{
+        padding: 50px 15px;
+    }
+
+    .hero h1,
+    .church-banner h1,
+    .school-banner h1,
+    .gallery-banner h1,
+    .announcement-banner h1,
+    .contact-banner h1{
+        font-size: 28px;
+    }
+
+    /* About and School cards */
+    .info{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about,
+    .school{
+        width: 90%;
+    }
+
+    /* Church page */
+    .church-about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .church-text{
+        width: 100%;
+    }
+
+    .reverend-image img{
+        width: 220px;
+        height: 260px;
+    }
+
+    /* School page */
+    .school-about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .headmaster-image img{
+        width: 220px;
+        height: 260px;
+    }
+
+    /* Gallery */
+    .gallery-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img{
+        height: 220px;
+    }
+
+    /* Contact page */
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form{
+        width: 90%;
+        margin: auto;
+    }
+
+    /* Ministries */
+    .ministry-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ministry-box{
+        width: 85%;
+    }
+
+    /* Forms */
+    input,
+    textarea,
+    button{
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <img src="logo.png" alt="COCIN Logo" class="nav-logo">
+
+    <a href="index.html">Home</a>
+    <a href="church.html">Church</a>
+    <a href="school.html">School</a>
+    <a href="announcement.html">Announcements</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="contact-banner">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you.</p>
+</section>
+
+<section class="contact-container">
+
+    <div class="contact-info">
+        <h2>Church Information</h2>
+
+        <p><strong>Church:</strong> COCIN LCC Giri</p>
+
+        <p><strong>Location:</strong> Giri, Abuja, Nigeria</p>
+
+        <p><strong>Reverend in Charge:</strong> Rev. Cabala Mwasara</p>
+
+        <p><strong>Phone:</strong> +234 XXX XXX XXXX</p>
+
+        <p><strong>Email:</strong> info@cocinlccgiri.org</p>
+
+        <p>
+            You are welcome to worship with us and participate
+            in our various ministries and fellowship activities.
+        </p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send a Message</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea rows="6" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 COCIN LCC Giri. All Rights Reserved.</p>
+     <p>Website Designed & Developed by Joseph Iliya</p>
+</footer>
+
+</body>
+</html>

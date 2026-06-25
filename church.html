@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+    <head>
+   <style>
+
+    body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f7fb;
+}
+
+nav{
+    background-color: navy;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-logo{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+nav a.active{
+    color:gold;
+    border-bottom:2px solid gold;
+    padding-bottom:5px;
+}
+    .church-about{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.reverend-image{
+    flex: 1;
+    text-align: center;
+}
+
+.reverend-image img{
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.church-text{
+    flex: 2;
+    background: linear-gradient(135deg, white, #e8f4ff);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.church-text h2{
+    color: navy;
+}
+
+.church-banner{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, navy, skyblue);
+    color: white;
+}
+
+.ministry-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.ministry-box{
+    background: linear-gradient(135deg, navy, skyblue);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 220px;
+    font-weight: bold;
+}
+
+.ministries,
+.sunday-school{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+@media (max-width: 768px){
+
+    /* Navbar */
+    nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .nav-logo{
+        width: 40px;
+        height: 40px;
+    }
+
+    nav a{
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    /* Hero / Banner Sections */
+    .hero,
+    .church-banner,
+    .school-banner,
+    .gallery-banner,
+    .announcement-banner,
+    .contact-banner{
+        padding: 50px 15px;
+    }
+
+    .hero h1,
+    .church-banner h1,
+    .school-banner h1,
+    .gallery-banner h1,
+    .announcement-banner h1,
+    .contact-banner h1{
+        font-size: 28px;
+    }
+
+    /* About and School cards */
+    .info{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about,
+    .school{
+        width: 90%;
+    }
+
+    /* Church page */
+    .church-about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .church-text{
+        width: 100%;
+    }
+
+    .reverend-image img{
+        width: 220px;
+        height: 260px;
+    }
+
+    /* School page */
+    .school-about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .headmaster-image img{
+        width: 220px;
+        height: 260px;
+    }
+
+    /* Gallery */
+    .gallery-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img{
+        height: 220px;
+    }
+
+    /* Contact page */
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form{
+        width: 90%;
+        margin: auto;
+    }
+
+    /* Ministries */
+    .ministry-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ministry-box{
+        width: 85%;
+    }
+
+    /* Forms */
+    input,
+    textarea,
+    button{
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+   </style>
+    </head>
+    <body>
+        <nav>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+             <img src="logo.jpg" alt="COCIN Logo" class="nav-logo">
+    <a href="index.html">Home</a>
+    <a href="church.html">Church</a>
+    <a href="school.html">School</a>
+    <a href="announcement.html">Announcements</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+             <section class="church-banner">
+    <h1>COCIN LCC Giri</h1>
+    <p>A Place of Worship, Fellowship and Spiritual Growth</p>
+</section>
+<section class="church-about">
+    <div>
+    <h2>About COCIN LCC Giri</h2>
+
+    <p>
+        COCIN LCC Giri is a Local Church Council (LCC) under the
+        Regional Church Council (RCC) Gwagwalada of the Church of Christ in Nations (COCIN).
+        Established in the early 2000s, the church has continued to serve as a center of worship,
+        discipleship, fellowship, and community development.
+    </p>
+
+    <p>
+        Under the leadership of Rev. Cabala Mwasara, the church is committed to
+        preaching the Gospel of Jesus Christ, nurturing believers in their faith,
+        and raising disciples who will positively impact their communities.
+    </p>
+
+    <p>
+        COCIN LCC Giri provides spiritual oversight to several Church Councils (CCs)
+        and Prayer Houses within its area of responsibility, supporting their growth
+        and development in ministry.
+    </p>
+
+    <p>
+        Through worship services, Bible studies, prayer meetings, evangelism,
+        and outreach programs, the church seeks to glorify God and transform lives
+        through the power of His Word.
+    </p>
+    </div>
+</section>
+    <section class="ministries">
+
+    <h2>Church Ministries & Groups</h2>
+
+    <div class="ministry-container">
+
+        <div class="ministry-box">Women Fellowship</div>
+
+        <div class="ministry-box">Men Fellowship</div>
+
+        <div class="ministry-box">Youth Fellowship</div>
+
+        <div class="ministry-box">Church Choir</div>
+
+        <div class="ministry-box">Church Band</div>
+
+        <div class="ministry-box">Boys Brigade</div>
+
+        <div class="ministry-box">Girls Brigade</div>
+
+    </div>
+
+</section>
+<section class="sunday-school">
+
+    <h2>Sunday School Department</h2>
+
+    <p>
+        The church places great emphasis on Christian education through its
+        Sunday School ministry, which is organized into age-appropriate classes.
+    </p>
+
+    <div class="ministry-container">
+
+        <div class="ministry-box">
+            Children Class (2–5 Years)
+        </div>
+
+        <div class="ministry-box">
+            Pre-Teen Class
+        </div>
+
+        <div class="ministry-box">
+            Teenage Class
+        </div>
+
+    </div>
+
+</section>
+    </body>
+</html>

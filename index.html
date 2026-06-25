@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+
+nav{
+
+    background-color: navy;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+nav a:hover{
+    color:gold;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.4s;
+
+}
+nav{
+    background-color: navy;
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+h1{
+    text-align: center;
+    margin-top: 50px;
+}
+.hero{
+    background:
+    linear-gradient(
+        rgba(0,0,50,0.55),
+        rgba(0,0,50,0.55)
+    ),
+    url("church-pic2.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content{
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero button{
+    background: gold;
+    color: navy;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover{
+    background: white;
+    transform: scale(1.05);
+}
+.church-logo{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+    margin-bottom:20px;
+
+    background:white;
+    padding:10px;
+    border-radius:50%;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+.about{
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px;
+}
+.school{
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px
+}
+
+.info{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    gap: 20px;
+}
+
+.about, .school{
+    width: 40%;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgb(225, 227, 240);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.services{
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, navy, #1a237e);
+    color: white;
+}
+
+.contact{
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+}
+
+.contact form{
+    max-width: 400px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact button{
+    width: 100%;
+    padding: 12px;
+    background-color: navy;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.contact button:hover{
+    background-color: darkblue;
+}
+footer{
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fb;
+}
+.menu-toggle{
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.gallery-grid img:hover{
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.about-link,
+.school-link{
+    text-decoration: none;
+    color: inherit;
+}
+.gallery-item,
+.gallery-item-preaching{
+    text-align:center;
+}
+
+.gallery-item p,
+.gallery-item-preaching p{
+    color:navy;
+    font-weight:bold;
+    margin-top:10px;
+}
+.reverend-photo{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px){
+
+    /* Navbar */
+    nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .nav-logo{
+        width: 40px;
+        height: 40px;
+    }
+
+    nav a{
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    /* Hero / Banner Sections */
+    .hero,
+    .church-banner,
+    .school-banner,
+    .gallery-banner,
+    .announcement-banner,
+    .contact-banner{
+        padding: 50px 15px;
+    }
+
+    .hero h1,
+    .church-banner h1,
+    .school-banner h1,
+    .gallery-banner h1,
+    .announcement-banner h1,
+    .contact-banner h1{
+        font-size: 28px;
+    }
+
+    /* About and School cards */
+    .info{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about,
+    .school{
+        width: 90%;
+    }
+
+    /* Church page */
+    .church-about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .church-text{
+        width: 100%;
+    }
+
+    .reverend-image img{
+        width: 220px;
+        height: 260px;
+    }
+
+    /* School page */
+    .school-about{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .headmaster-image img{
+        width: 220px;
+        height: 260px;
+    }
+
+    /* Gallery */
+    .gallery-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img{
+        height: 220px;
+    }
+
+    /* Contact page */
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form{
+        width: 90%;
+        margin: auto;
+    }
+
+    /* Ministries */
+    .ministry-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ministry-box{
+        width: 85%;
+    }
+
+    /* Forms */
+    input,
+    textarea,
+    button{
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+    </style>
+
+    <title>COCIN LCC Giri</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="now.css">
+</head>
+<script>
+function toggleMenu(){
+    document.querySelector("nav").classList.toggle("active");
+}
+</script>
+<body>
+
+<nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <img src="logo.jpg" alt="COCIN Logo" class="nav-logo">
+    <a href="index.html">Home</a>
+    <a href="church.html">Church</a>
+    <a href="school.html">School</a>
+    <a href="announcement.html">Announcement</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<section class="hero">
+    <div class="hero-content">
+        <img src="logo.jpg" alt="COCIN Logo" class="church-logo">
+        <h1>Welcome to COCIN LCC Giri</h1>
+        <p>A Place of Worship, Fellowship and Spiritual Growth</p>
+        <button>Join Us This Sunday</button>
+    </div>
+</section>
+<section class="church-gallery">
+
+    <h2>Life at COCIN LCC Giri</h2>
+
+    <div class="gallery-grid">
+
+    <div class="gallery-item-preaching">
+    <img src="reverend-preaching.png"
+         alt="Reverend Preaching"
+         class="reverend-photo">
+
+    <p>Rev. Cabala Mwasara Preaching</p>
+</div>
+
+    <div class="gallery-item">
+        <img src="choir.jpg" alt="Church Choir">
+        <p>Church Choir</p>
+    </div>
+
+    <div class="gallery-item">
+        <img src="women-fellowship.png" alt="Women Fellowship">
+        <p>Women Fellowship</p>
+    </div>
+
+</div>
+
+</section>
+
+<section class="info">
+
+   <a href="church.html" class="about-link">
+<div class="about">
+        <h2>About Our Church</h2>
+        <p>COCIN LCC Giri is dedicated to worship, discipleship, fellowship and community service.</p>
+    </div>
+
+   <a href="school.html" class="school-link">
+<div class="school">
+        <h2>Our School</h2>
+        <h3>Sound Mind Academy</h3>
+        <p>We provide quality education while nurturing Christian values and academic excellence.</p>
+    </div>
+
+</section>
+
+<section class="services">
+    <h2>Service Times</h2>
+    <p>Sunday Worship: 8:00 AM</p>
+    <p>Bible Study: Sunday 8:30 AM</p>
+    <p>Mid Week Fellowship: Wednesday 4:00 PM</p>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<hi>
+     <P> 
+        May the grace of the Lord continue to guild and protect you. Amen 
+     </P>
+</hi>
+
+<footer>
+    <p>© 2026 COCIN LCC Giri. All Rights Reserved.</p>
+     <p>Website Designed & Developed by Joseph Iliya</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+.headmaster-section{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 60px 20px;
+    max-width: 1100;
+    margin: auto;
+}
+.headmaster-image{
+    flex: 1;
+    text-align: center;
+}
+.headmaster-image img{
+    width: 280px;
+    height:320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 2);
+}
+.headmaster-image h3{
+    color: navy;
+    margin-top: 15px;
+}
+.headmaster-text{
+    flex: 2;
+    background: linear-gradient(135deg, white,#e6f7ff);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: o 4px 15px rgba(0, 0, 0,0.1);
+}
+.headmaster-text h2{
+    color: navy;
+}
+.headmaster-text ul{
+    padding-left: 20px;
+}
+@media(max-width:768x){
+    .headmaster-section{
+        flex-direction: column;
+        text-align: center;
+    }
+    .headmaster-image img{
+        width:220px;
+        height: 260px;
+    }
+}
